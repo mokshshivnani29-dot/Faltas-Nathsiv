@@ -1,0 +1,36 @@
+NATHSIV · GESTIÓN DE FALTAS  (versión 1.0.0)
+=============================================
+
+Aplicación independiente para preparar la lista de compra a proveedores a partir de
+los pedidos de los clientes y del stock del almacén. No forma parte de Nathsiv Business.
+
+CONTENIDO
+  index.html            la aplicación
+  faltas-core.js        cálculos y lectura de documentos
+  data/catalogo.json    copia del catálogo vigente (1 de enero de 2027)
+  f/ fotos/ fq/         fotografías de los artículos
+  vendor/               lectores de PDF, Excel y fotos (funcionan sin Internet)
+
+CÓMO PUBLICARLA (recomendado: un repositorio nuevo en GitHub)
+  1. En GitHub crea un repositorio nuevo, por ejemplo «nathsiv-faltas».
+  2. Sube TODO el contenido de esta carpeta (no la carpeta, sino lo que hay dentro).
+  3. Settings → Pages → «Deploy from a branch» → main → carpeta raíz (/) → Save.
+  4. Se abrirá en  https://mokshshivnani29-dot.github.io/nathsiv-faltas/
+  En el iPad o el iPhone: ábrela en Safari → Compartir → «Añadir a pantalla de inicio».
+
+  Publicada en esa misma dirección (mokshshivnani29-dot.github.io), la app puede leer
+  directamente los pedidos que la app de Pedidos tenga guardados en ese dispositivo.
+
+CATÁLOGO Y FOTOS
+  Con conexión usa el catálogo vigente publicado en la web de Nathsiv Business, así
+  siempre está al día. Si no responde, usa la copia incluida en data/.
+
+SINCRONIZACIÓN ENTRE ORDENADOR, IPAD Y MÓVIL
+  Pestaña «Semanas» → «Sincronización» → escribe la clave de GitHub del repositorio
+  privado (la misma de Nathsiv Business). Se guarda solo en ese dispositivo. Sin clave,
+  las faltas se guardan únicamente en el dispositivo donde se trabaja.
+
+PROBARLA EN EL ORDENADOR SIN PUBLICARLA
+  Abrir index.html con doble clic no sirve (el navegador bloquea los archivos locales).
+  Con Python instalado: en esta carpeta ejecuta  python -m http.server 8000  y abre
+  http://localhost:8000
