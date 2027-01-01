@@ -1,4 +1,4 @@
-NATHSIV · GESTIÓN DE FALTAS  (versión 1.0.0)
+NATHSIV · GESTIÓN DE FALTAS  (versión 1.1.0)
 =============================================
 
 Aplicación independiente para preparar la lista de compra a proveedores a partir de
@@ -32,5 +32,10 @@ SINCRONIZACIÓN ENTRE ORDENADOR, IPAD Y MÓVIL
 
 PROBARLA EN EL ORDENADOR SIN PUBLICARLA
   Abrir index.html con doble clic no sirve (el navegador bloquea los archivos locales).
-  Con Python instalado: en esta carpeta ejecuta  python -m http.server 8000  y abre
-  http://localhost:8000
+  Con Node instalado: en esta carpeta ejecuta  node tests/servidor.js  y abre
+  http://localhost:8123
+
+PRUEBAS AUTOMÁTICAS
+  En esta carpeta ejecuta  node --test tests/
+  Los cuatro pedidos reales y sus resultados esperados están en tests/privado/. Esa
+  carpeta no se sube a GitHub porque el repositorio es público y llevan datos de clientes.

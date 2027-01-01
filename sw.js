@@ -1,5 +1,5 @@
 /* Nathsiv · Gestión de faltas — con conexión, siempre la última versión; sin conexión, la copia guardada */
-const V='nathsiv-faltas-1.0.0',IMG='nathsiv-faltas-fotos-1';
+const V='nathsiv-faltas-1.1.0',IMG='nathsiv-faltas-fotos-1';
 const FILES=['./','index.html','faltas-core.js','data/catalogo.json','manifest.webmanifest','icon-192.png','vendor/pdf.min.js','vendor/pdf.worker.min.js','vendor/xlsx.full.min.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x!==IMG).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
