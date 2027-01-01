@@ -12,10 +12,10 @@ CONTENIDO
   vendor/               lectores de PDF, Excel y fotos (funcionan sin Internet)
 
 CÓMO PUBLICARLA (recomendado: un repositorio nuevo en GitHub)
-  1. En GitHub crea un repositorio nuevo, por ejemplo «nathsiv-faltas».
+  1. En GitHub crea un repositorio nuevo, por ejemplo «Faltas-Nathsiv».
   2. Sube TODO el contenido de esta carpeta (no la carpeta, sino lo que hay dentro).
   3. Settings → Pages → «Deploy from a branch» → main → carpeta raíz (/) → Save.
-  4. Se abrirá en  https://mokshshivnani29-dot.github.io/nathsiv-faltas/
+  4. Se abrirá en  https://mokshshivnani29-dot.github.io/Faltas-Nathsiv/
   En el iPad o el iPhone: ábrela en Safari → Compartir → «Añadir a pantalla de inicio».
 
   Publicada en esa misma dirección (mokshshivnani29-dot.github.io), la app puede leer
